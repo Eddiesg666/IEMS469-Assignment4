@@ -17,7 +17,7 @@ python -m pip install -r requirements.txt
 python data.py --source Assignment3-data --mode two --invert --out private_data
 ```
 
-This filters to label indices `0..9`, keeps the separately held-out test examples isolated, and makes the same stratified train/validation split (seed 2026). **It should print the same SHA256 fingerprint as above.** If so, your GA results are reusable. You need not execute this step if using the verified `private_data` already included in the download.
+This filters to label indices `0..9`, keeps the separately held-out test examples isolated, and makes the same stratified train/validation split (seed 2026). **It should print the same SHA256 fingerprint as above.** 
 
 **If** your instructor later provides the four files literally named `train X.npy`, `train y.npy`, `test X.npy`, and `test y.npy`, those are a different loader input. Use `python data.py --source Assignment4-data --mode four --out private_data`. If its fingerprint differs, both GA and BO searches must be rerun; never reuse results across different datasets.
 
