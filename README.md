@@ -19,7 +19,6 @@ python data.py --source Assignment3-data --mode two --invert --out private_data
 
 This filters to label indices `0..9`, keeps the separately held-out test examples isolated, and makes the same stratified train/validation split (seed 2026). **It should print the same SHA256 fingerprint as above.** 
 
-**If** your instructor later provides the four files literally named `train X.npy`, `train y.npy`, `test X.npy`, and `test y.npy`, those are a different loader input. Use `python data.py --source Assignment4-data --mode four --out private_data`. If its fingerprint differs, both GA and BO searches must be rerun; never reuse results across different datasets.
 
 ## Verification and quantitative controls
 
@@ -34,7 +33,7 @@ python validate_bo.py
 - `validate_bo.py`: the **actual linked package** optimizes a synthetic objective with known optimum `(B=256, tanh)`; confirms categorical coverage, trial count and near-optimal selection. This requires `bayesian-optimization` to be installed.
 - The tests and validation scripts never read the held-out test samples.
 
-## Full searches - on the verified digit-only course dataset
+## Full searches
 
 ```bash
 python search_ga.py --population 8 --generations 8 --max-age 3 \
@@ -65,13 +64,11 @@ Each selected model is freshly initialized and trained on all development data (
 python build_report.py --username Eddiesg666 --repo IEMS469-Assignment4 --final
 ```
 
-Final mode requires BOTH completed optimizers, BOTH final held-out evaluations, passing quantitative validation, and the official four-array dataset. `build_report.py` enforces 10 pages at most, US Letter and 1-inch margins, with 12-point body and tables. Draft mode is always allowed:
+Final mode requires BOTH completed optimizers, BOTH final held-out evaluations, passing quantitative validation, and the official four-array dataset. `build_report.py` enforces 10 pages at most, US Letter and 1-inch margins, with 12-point body and tables. 
 
 ```bash
 python build_report.py --username Eddiesg666 --repo IEMS469-Assignment4
 ```
-
-The report generator recognizes the verified two-file instructor dataset and does not require `--allow-derived`. It still requires completed GA and BO experiments, final tests and validation before producing a FINAL report.
 
 ## Output files
 
