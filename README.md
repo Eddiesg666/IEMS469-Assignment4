@@ -13,12 +13,6 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-`bayesian-optimization==2.0.4` is deliberately pinned to the documented Python-3.9-compatible API. Do not install an unrelated package named `bayes_opt`.
-
-## Reproduce the digit-only dataset from the TWO official course files (optional)
-
-Put your original `train_data.npy` and `test_data.npy` together inside `Assignment3-data/`. They already contain features and labels, grouped by writer. Run:
-
 ```bash
 python data.py --source Assignment3-data --mode two --invert --out private_data
 ```
