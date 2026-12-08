@@ -1,0 +1,478 @@
+[
+  {
+    "from_generation": 0,
+    "child_generation": 1,
+    "parent_a": [
+      138,
+      "tanh"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 2,
+    "child_config": [
+      66,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 0,
+    "child_generation": 1,
+    "parent_a": [
+      138,
+      "tanh"
+    ],
+    "parent_b": [
+      276,
+      "tanh"
+    ],
+    "crossover_point": 6,
+    "child_config": [
+      134,
+      "tanh"
+    ]
+  },
+  {
+    "from_generation": 0,
+    "child_generation": 1,
+    "parent_a": [
+      276,
+      "tanh"
+    ],
+    "parent_b": [
+      263,
+      "tanh"
+    ],
+    "crossover_point": 2,
+    "child_config": [
+      516,
+      "tanh"
+    ]
+  },
+  {
+    "from_generation": 0,
+    "child_generation": 1,
+    "parent_a": [
+      138,
+      "tanh"
+    ],
+    "parent_b": [
+      276,
+      "tanh"
+    ],
+    "crossover_point": 8,
+    "child_config": [
+      643,
+      "tanh"
+    ]
+  },
+  {
+    "from_generation": 1,
+    "child_generation": 2,
+    "parent_a": [
+      66,
+      "relu"
+    ],
+    "parent_b": [
+      263,
+      "tanh"
+    ],
+    "crossover_point": 3,
+    "child_config": [
+      121,
+      "tanh"
+    ]
+  },
+  {
+    "from_generation": 1,
+    "child_generation": 2,
+    "parent_a": [
+      66,
+      "relu"
+    ],
+    "parent_b": [
+      276,
+      "tanh"
+    ],
+    "crossover_point": 9,
+    "child_config": [
+      65,
+      "tanh"
+    ]
+  },
+  {
+    "from_generation": 1,
+    "child_generation": 2,
+    "parent_a": [
+      66,
+      "relu"
+    ],
+    "parent_b": [
+      134,
+      "tanh"
+    ],
+    "crossover_point": 6,
+    "child_config": [
+      71,
+      "tanh"
+    ]
+  },
+  {
+    "from_generation": 1,
+    "child_generation": 2,
+    "parent_a": [
+      138,
+      "tanh"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 2,
+    "child_config": [
+      64,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 2,
+    "child_generation": 3,
+    "parent_a": [
+      138,
+      "tanh"
+    ],
+    "parent_b": [
+      121,
+      "tanh"
+    ],
+    "crossover_point": 3,
+    "child_config": [
+      121,
+      "tanh"
+    ]
+  },
+  {
+    "from_generation": 2,
+    "child_generation": 3,
+    "parent_a": [
+      134,
+      "tanh"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 11,
+    "child_config": [
+      134,
+      "tanh"
+    ]
+  },
+  {
+    "from_generation": 2,
+    "child_generation": 3,
+    "parent_a": [
+      134,
+      "tanh"
+    ],
+    "parent_b": [
+      66,
+      "relu"
+    ],
+    "crossover_point": 8,
+    "child_config": [
+      125,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 2,
+    "child_generation": 3,
+    "parent_a": [
+      121,
+      "tanh"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 9,
+    "child_config": [
+      121,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 3,
+    "child_generation": 4,
+    "parent_a": [
+      134,
+      "tanh"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 3,
+    "child_config": [
+      64,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 3,
+    "child_generation": 4,
+    "parent_a": [
+      121,
+      "tanh"
+    ],
+    "parent_b": [
+      66,
+      "relu"
+    ],
+    "crossover_point": 8,
+    "child_config": [
+      121,
+      "sigmoid"
+    ]
+  },
+  {
+    "from_generation": 3,
+    "child_generation": 4,
+    "parent_a": [
+      66,
+      "relu"
+    ],
+    "parent_b": [
+      66,
+      "relu"
+    ],
+    "crossover_point": 5,
+    "child_config": [
+      66,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 3,
+    "child_generation": 4,
+    "parent_a": [
+      64,
+      "relu"
+    ],
+    "parent_b": [
+      66,
+      "relu"
+    ],
+    "crossover_point": 11,
+    "child_config": [
+      64,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 4,
+    "child_generation": 5,
+    "parent_a": [
+      64,
+      "relu"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 2,
+    "child_config": [
+      64,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 4,
+    "child_generation": 5,
+    "parent_a": [
+      64,
+      "relu"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 6,
+    "child_config": [
+      71,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 4,
+    "child_generation": 5,
+    "parent_a": [
+      66,
+      "relu"
+    ],
+    "parent_b": [
+      121,
+      "relu"
+    ],
+    "crossover_point": 7,
+    "child_config": [
+      571,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 4,
+    "child_generation": 5,
+    "parent_a": [
+      121,
+      "relu"
+    ],
+    "parent_b": [
+      66,
+      "relu"
+    ],
+    "crossover_point": 7,
+    "child_config": [
+      121,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 5,
+    "child_generation": 6,
+    "parent_a": [
+      64,
+      "relu"
+    ],
+    "parent_b": [
+      125,
+      "relu"
+    ],
+    "crossover_point": 6,
+    "child_config": [
+      47,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 5,
+    "child_generation": 6,
+    "parent_a": [
+      125,
+      "relu"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 3,
+    "child_config": [
+      64,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 5,
+    "child_generation": 6,
+    "parent_a": [
+      121,
+      "relu"
+    ],
+    "parent_b": [
+      66,
+      "relu"
+    ],
+    "crossover_point": 7,
+    "child_config": [
+      121,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 5,
+    "child_generation": 6,
+    "parent_a": [
+      125,
+      "relu"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 8,
+    "child_config": [
+      116,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 6,
+    "child_generation": 7,
+    "parent_a": [
+      47,
+      "relu"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 4,
+    "child_config": [
+      64,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 6,
+    "child_generation": 7,
+    "parent_a": [
+      71,
+      "relu"
+    ],
+    "parent_b": [
+      121,
+      "relu"
+    ],
+    "crossover_point": 9,
+    "child_config": [
+      127,
+      "relu"
+    ]
+  },
+  {
+    "from_generation": 6,
+    "child_generation": 7,
+    "parent_a": [
+      64,
+      "relu"
+    ],
+    "parent_b": [
+      64,
+      "relu"
+    ],
+    "crossover_point": 1,
+    "child_config": [
+      64,
+      "sigmoid"
+    ]
+  },
+  {
+    "from_generation": 6,
+    "child_generation": 7,
+    "parent_a": [
+      71,
+      "relu"
+    ],
+    "parent_b": [
+      47,
+      "relu"
+    ],
+    "crossover_point": 5,
+    "child_config": [
+      77,
+      "relu"
+    ]
+  }
+]

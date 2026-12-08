@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+private_data/
+data_source/
+*.zip
+*.whl
+*.tmp
+runs/fitness_cache.json
+runs/*/model.pt
+assignment4_report_DRAFT.pdf
+*.npy
+*.npz

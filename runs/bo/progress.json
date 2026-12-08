@@ -1,0 +1,202 @@
+[
+  {
+    "trial": 1,
+    "log2_batch": 7.0,
+    "activation_code": 0.0,
+    "B": 128,
+    "activation": "relu",
+    "val_macro_f1": 0.9592762605061689,
+    "best_epoch": 24,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 2,
+    "log2_batch": 7.0,
+    "activation_code": 1.0,
+    "B": 128,
+    "activation": "sigmoid",
+    "val_macro_f1": 0.9101623057110808,
+    "best_epoch": 26,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 3,
+    "log2_batch": 7.0,
+    "activation_code": 2.0,
+    "B": 128,
+    "activation": "tanh",
+    "val_macro_f1": 0.9516290957147449,
+    "best_epoch": 28,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 4,
+    "log2_batch": 6.478070421272003,
+    "activation_code": 0.4386912698538459,
+    "B": 89,
+    "activation": "relu",
+    "val_macro_f1": 0.9620101134176409,
+    "best_epoch": 16,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 5,
+    "log2_batch": 4.533394129888776,
+    "activation_code": 1.9532709563206023,
+    "B": 23,
+    "activation": "tanh",
+    "val_macro_f1": 0.9551092937673727,
+    "best_epoch": 7,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 6,
+    "log2_batch": 9.92530296542602,
+    "activation_code": 0.9585797193603631,
+    "B": 972,
+    "activation": "sigmoid",
+    "val_macro_f1": 0.8442463034175841,
+    "best_epoch": 28,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 7,
+    "log2_batch": 9.470291091071648,
+    "activation_code": 0.3962821780378363,
+    "B": 709,
+    "activation": "relu",
+    "val_macro_f1": 0.9220619315845552,
+    "best_epoch": 28,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 8,
+    "log2_batch": 8.699376810854567,
+    "activation_code": 1.1165002297317166,
+    "B": 416,
+    "activation": "sigmoid",
+    "val_macro_f1": 0.8850996445982062,
+    "best_epoch": 27,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 9,
+    "log2_batch": 6.411574381554119,
+    "activation_code": 0.0,
+    "B": 85,
+    "activation": "relu",
+    "val_macro_f1": 0.9626929058634252,
+    "best_epoch": 19,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 10,
+    "log2_batch": 5.576863640828386,
+    "activation_code": 0.5460683727855112,
+    "B": 48,
+    "activation": "sigmoid",
+    "val_macro_f1": 0.9445276452189935,
+    "best_epoch": 24,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 11,
+    "log2_batch": 6.4880434027800185,
+    "activation_code": 0.024173556932245877,
+    "B": 90,
+    "activation": "relu",
+    "val_macro_f1": 0.964267362826012,
+    "best_epoch": 20,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 12,
+    "log2_batch": 5.6979246670903345,
+    "activation_code": 1.996639005628805,
+    "B": 52,
+    "activation": "tanh",
+    "val_macro_f1": 0.9605917088851876,
+    "best_epoch": 19,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 13,
+    "log2_batch": 4.0,
+    "activation_code": 0.662349984261264,
+    "B": 16,
+    "activation": "sigmoid",
+    "val_macro_f1": 0.9625883804504024,
+    "best_epoch": 15,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 14,
+    "log2_batch": 4.444817885392288,
+    "activation_code": 0.0013290089189947896,
+    "B": 22,
+    "activation": "relu",
+    "val_macro_f1": 0.97164152507364,
+    "best_epoch": 13,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 15,
+    "log2_batch": 4.734401578328107,
+    "activation_code": 1.0628808596586972,
+    "B": 27,
+    "activation": "sigmoid",
+    "val_macro_f1": 0.9588078700826965,
+    "best_epoch": 27,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 16,
+    "log2_batch": 8.473804179541805,
+    "activation_code": 0.0,
+    "B": 356,
+    "activation": "relu",
+    "val_macro_f1": 0.9386951628385478,
+    "best_epoch": 24,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 17,
+    "log2_batch": 4.020898982420995,
+    "activation_code": 0.0015004927840169824,
+    "B": 16,
+    "activation": "relu",
+    "val_macro_f1": 0.9729260114317786,
+    "best_epoch": 11,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 18,
+    "log2_batch": 4.015539897176358,
+    "activation_code": 1.5823634376721958,
+    "B": 16,
+    "activation": "tanh",
+    "val_macro_f1": 0.9670211079880318,
+    "best_epoch": 16,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 19,
+    "log2_batch": 6.327868053084017,
+    "activation_code": 2.0,
+    "B": 80,
+    "activation": "tanh",
+    "val_macro_f1": 0.9566810652792854,
+    "best_epoch": 20,
+    "decoded_already_seen": false
+  },
+  {
+    "trial": 20,
+    "log2_batch": 5.770816060181007,
+    "activation_code": 1.3567412242382535,
+    "B": 55,
+    "activation": "sigmoid",
+    "val_macro_f1": 0.943334779867578,
+    "best_epoch": 27,
+    "decoded_already_seen": false
+  }
+]

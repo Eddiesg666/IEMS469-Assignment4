@@ -1,0 +1,22 @@
+{
+  "known_global_optimum": {
+    "B": 256,
+    "activation": "tanh",
+    "fitness": 1.0
+  },
+  "selected": {
+    "B": 256,
+    "activation": "tanh"
+  },
+  "best_fitness": 1.0,
+  "n_trials": 20,
+  "n_unique": 20,
+  "initial_anchor_activations": [
+    "relu",
+    "sigmoid",
+    "tanh"
+  ],
+  "gaussian_process_improved_over_initial": true,
+  "distance_log2_to_optimum": 0.0,
+  "all_pass": true
+}

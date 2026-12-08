@@ -1,0 +1,179 @@
+{
+  "method": "GA",
+  "B": 71,
+  "activation": "relu",
+  "fitness": 0.9674216933656113,
+  "best_epoch": 17,
+  "selected_generation": 7,
+  "population": 8,
+  "generations": 8,
+  "max_age": 3,
+  "mutation": 0.055,
+  "seed": 2026,
+  "max_historical_fitness": 0.9674216933656113,
+  "history": [
+    {
+      "generation": 0,
+      "avg_fitness": 0.9049469792780425,
+      "max_fitness": 0.9663085507795224,
+      "best_so_far": 0.9663085507795224,
+      "unique_fraction": 1.0,
+      "mean_age": 0.0,
+      "max_age": 0
+    },
+    {
+      "generation": 1,
+      "avg_fitness": 0.9383151153052729,
+      "max_fitness": 0.9663085507795224,
+      "best_so_far": 0.9663085507795224,
+      "unique_fraction": 1.0,
+      "mean_age": 0.5,
+      "max_age": 1
+    },
+    {
+      "generation": 2,
+      "avg_fitness": 0.9579833788467218,
+      "max_fitness": 0.9663085507795224,
+      "best_so_far": 0.9663085507795224,
+      "unique_fraction": 0.875,
+      "mean_age": 0.75,
+      "max_age": 2
+    },
+    {
+      "generation": 3,
+      "avg_fitness": 0.9586017728517413,
+      "max_fitness": 0.9663085507795224,
+      "best_so_far": 0.9663085507795224,
+      "unique_fraction": 1.0,
+      "mean_age": 0.625,
+      "max_age": 2
+    },
+    {
+      "generation": 4,
+      "avg_fitness": 0.9564641401333199,
+      "max_fitness": 0.9663085507795224,
+      "best_so_far": 0.9663085507795224,
+      "unique_fraction": 0.75,
+      "mean_age": 0.75,
+      "max_age": 2
+    },
+    {
+      "generation": 5,
+      "avg_fitness": 0.9595140139911298,
+      "max_fitness": 0.9674216933656113,
+      "best_so_far": 0.9674216933656113,
+      "unique_fraction": 0.75,
+      "mean_age": 0.625,
+      "max_age": 2
+    },
+    {
+      "generation": 6,
+      "avg_fitness": 0.964049401896426,
+      "max_fitness": 0.9674216933656113,
+      "best_so_far": 0.9674216933656113,
+      "unique_fraction": 0.625,
+      "mean_age": 0.75,
+      "max_age": 2
+    },
+    {
+      "generation": 7,
+      "avg_fitness": 0.9612509675307592,
+      "max_fitness": 0.9674216933656113,
+      "best_so_far": 0.9674216933656113,
+      "unique_fraction": 0.75,
+      "mean_age": 0.75,
+      "max_age": 2
+    }
+  ],
+  "last_generation_candidates": [
+    {
+      "generation": 7,
+      "position": 0,
+      "B": 71,
+      "activation": "relu",
+      "fitness": 0.9674216933656113,
+      "age": 2,
+      "born": 5,
+      "chromosome": "000011100000",
+      "best_epoch": 17
+    },
+    {
+      "generation": 7,
+      "position": 1,
+      "B": 64,
+      "activation": "relu",
+      "fitness": 0.9663085507795224,
+      "age": 1,
+      "born": 6,
+      "chromosome": "000011000100",
+      "best_epoch": 19
+    },
+    {
+      "generation": 7,
+      "position": 2,
+      "B": 64,
+      "activation": "relu",
+      "fitness": 0.9663085507795224,
+      "age": 2,
+      "born": 5,
+      "chromosome": "000011000100",
+      "best_epoch": 19
+    },
+    {
+      "generation": 7,
+      "position": 3,
+      "B": 47,
+      "activation": "relu",
+      "fitness": 0.9657531569944254,
+      "age": 1,
+      "born": 6,
+      "chromosome": "000001111100",
+      "best_epoch": 13
+    },
+    {
+      "generation": 7,
+      "position": 4,
+      "B": 64,
+      "activation": "relu",
+      "fitness": 0.9663085507795224,
+      "age": 0,
+      "born": 7,
+      "chromosome": "000011000100",
+      "best_epoch": 19
+    },
+    {
+      "generation": 7,
+      "position": 5,
+      "B": 127,
+      "activation": "relu",
+      "fitness": 0.9576578062429084,
+      "age": 0,
+      "born": 7,
+      "chromosome": "000111000100",
+      "best_epoch": 20
+    },
+    {
+      "generation": 7,
+      "position": 6,
+      "B": 64,
+      "activation": "sigmoid",
+      "fitness": 0.9371452471714642,
+      "age": 0,
+      "born": 7,
+      "chromosome": "000011000101",
+      "best_epoch": 27
+    },
+    {
+      "generation": 7,
+      "position": 7,
+      "B": 77,
+      "activation": "relu",
+      "fitness": 0.9631041841330974,
+      "age": 0,
+      "born": 7,
+      "chromosome": "000011111000",
+      "best_epoch": 17
+    }
+  ],
+  "fitness_cache_signature": "8267a8f03ed9-s2026-max28-min10-p5"
+}
