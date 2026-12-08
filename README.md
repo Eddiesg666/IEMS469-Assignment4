@@ -3,13 +3,6 @@
 **GitHub username:** Eddiesg666  
 **Repository:** `IEMS469-Assignment4`  
 
-The train file holds 100 writers / 31,825 records (62 classes); test file has 3,621 examples. As Assignment 4 specifies **digits only**, use label indices `0..9`: 9,517 development images, 1,049 held-out test images, and a stratified 80/20 development split (7,614 train / 1,903 validation).
-- **Critical verification:** independently processing your newly uploaded TWO course `.npy` files reproduces the **exact same SHA256 training-data fingerprint** (`8267a8f03ed9c7673d8737eef2683d0e4310e67a42319f34afc1d72945bfd993`) as the included GA run. **Do not rerun GA**; its existing metrics, training weights, logs and test result remain valid.
-- The included `private_data` is exactly that verified digit subset. Files `train_data.npy` and `test_data.npy` themselves are deliberately **not redistributed** in the ZIP or on GitHub.
-- `runs/ga/`: completed, 8 generations, population 8; last-generation winner **B=71, ReLU**, validation macro-F1 **0.96742**, held-out test macro-F1 **0.9728** (17 full-data epochs).
-- All 21 automated tests pass; separately measured controls include true vs shuffled labels, independent F1, synthetic GA optimum, roulette, age selection and reproducibility.
-- **Only real BO remains:** run `python search_bo.py` after dependencies install, then the BO final evaluation and report. BO requires the genuine linked `bayesian-optimization` package and was not run in this environment.
-
 ## Setup on Mac (Python 3.9)
 
 ```bash
